@@ -1,0 +1,19 @@
+<div class="app-background">
+  <app-navbar *ngIf="showNavbar"></app-navbar>
+
+  <div class="page-content" [class.no-top-padding]="!showNavbar">
+  <router-outlet></router-outlet>
+</div>
+</div>
+
+<footer class="site-footer" *ngIf="showNavbar">
+  <div class="footer-links">
+    <a routerLink="/privacy-policy">Privacy Policy</a>
+    <span>•</span>
+    <a routerLink="/terms-and-conditions">Terms & Conditions</a>
+  </div>
+
+  <div class="copyright">
+    © {{ currentYear }} New Sound Cafe
+  </div>
+</footer>
